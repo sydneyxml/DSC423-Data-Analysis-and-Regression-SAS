@@ -1,0 +1,134 @@
+
+  Obs           County  Pct_Voted  MedianAge  MeanSavings  Pct_Poverty  PopulationDensity  Gender
+-----  ---------------  ---------  ---------  -----------  -----------  -----------------  ------
+    1  Floyd, IA            47.59       37.9       134049         12.7               33.8  F
+    2  Yellowstone, MT      35.72       33.5        87121         12.6               44.8  M
+    3  Harney, OR           28.86       35.7        89645         12.8                0.7  M
+    4  Crook, WY            21.17       33.4       113381         10.3                1.9  M
+    5  Morrow, OR           33.79       33.6        54786          7.3                  4  M
+    6  Sullivan, TN         36.74       36.9        65711         16.1              354.7  M
+    7  Caroline, VA         48.63       33.2        62698         14.6               37.6  F
+    8  Christian, IL         51.4       36.3       117869         11.1               48.7  F
+    9  Chickasaw, IA        43.87       35.7       173639          9.4               26.4  F
+   10  Jackson, IA          47.51         35       131448           13               31.6  F
+   11  Kent, DE             38.17       31.1       120322           13              196.4  M
+   12  Cass, MO             34.26       32.3        57171          9.2               96.4  M
+   13  Rio Grande, CO          34       33.7        52253           23               11.7  M
+   14  Sheboygan, WI         37.7       33.8        83360          7.3              204.8  M
+   15  Harford, MD          33.67       32.1        53662            6              442.6  F
+   16  Laurens, SC          38.59         34        48839           16               82.7  M
+   17  Fayette, TN          48.91       32.3        54592         25.1                 37  M
+   18  Marion, OR           37.28       33.7        74478         14.9              202.4  M
+   19  Ford, KS             25.44       30.2        91769         15.7               25.3  F
+   20  Wise, VA              51.7       33.9        89207           23              109.3  F
+   21  Calhoun, TX          37.62       32.7       117404         17.8                 39  M
+   22  Kings, NY             70.7       32.3       100509         31.6            32360.3  M
+   23  St. Johns, FL        30.74         37        81562         11.8              148.3  M
+   24  Carroll, MD          28.12       33.3        91878          4.6              289.8  F
+   25  Kenton, KY           30.76       31.8        65586         13.2              880.7  F
+
+                                                      Descriptives
+
+                                                  The MEANS Procedure
+
+ Variable         Minimum        Maximum         Median   Lower Quartile   Upper Quartile
+ ----------------------------------------------------------------------------------------
+ Pct_Voted     21.1700000     70.7000000     37.2800000       33.6700000       47.5100000
+ MedianAge     30.2000000     37.9000000     33.6000000       32.3000000       35.0000000
+ ----------------------------------------------------------------------------------------
+
+                                                       Histogram
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Pct_Voted
+
+                                                        Moments
+
+N                                 25    Sum Weights                       25
+Mean                       38.917600    Sum Observations          972.940000
+Std Deviation              10.539684    Variance                  111.084936
+Skewness                    1.063937    Kurtosis                    2.091330
+Uncorrected SS          40530.528200    Corrected SS             2666.038456
+Coeff Variation            27.082050    Std Error Mean              2.107937
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      38.917600  Std Deviation   10.539684
+Median    37.280000  Variance       111.084936
+Mode              .  Range           49.530000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      21.170000
+1%          21.170000
+5%          25.440000
+10%         28.120000
+25% Q1      33.670000
+50% Median  37.280000
+75% Q3      47.510000
+90%         51.400000
+95%         51.700000
+99%         70.700000
+100% Max    70.700000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+21.170000         4  48.630000         7
+25.440000        19  48.910000        17
+28.120000        24  51.400000         8
+28.860000         3  51.700000        20
+30.740000        23  70.700000        22
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.926231118  0.071155054
+Kolmogorov-Smirnov  0.192398138  0.275877984
+Anderson-Darling    0.611641429      0.05
+Cramer-von Mises    0.106805263  0.55594555
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.46241    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+
+                                     Boxplot - Percentage of People Voted by Gender
+
+                                     Boxplot - Percentage of People Voted by Gender
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Pct_Voted
+
+Majority_gender       N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+Female               10        25.44        30.76        45.69        48.63        51.70        40.87        10.23
+Male                 15        21.17        33.79        36.74        38.17        70.70        37.62        10.89
+------------------------------------------------------------------------------------------------------------
+                                                    Gender Breakdown
+
+                                                   The FREQ Procedure
+
+                                             Cumulative    Cumulative
+MAJORITY_GENDER    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Female                    10     40.00           10        40.00
+Male                      15     60.00           25       100.00

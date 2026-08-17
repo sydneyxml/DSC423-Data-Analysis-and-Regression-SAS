@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T15:10:00Z",
+  "_captured_run_id": "r_57d9e1307f59477e934e39ff65f95cab",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote phone (30 rows, 9 columns).",
+    "NOTE: Wrote phone_new (30 rows, 17 columns).",
+    "NOTE: Wrote phone_comb (31 rows, 17 columns).",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

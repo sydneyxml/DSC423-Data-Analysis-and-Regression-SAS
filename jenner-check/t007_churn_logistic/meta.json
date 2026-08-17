@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_churn_logistic",
+  "source_file": "Assignment6/HW6.sas",
+  "source_blob_sha": "481ad6494401d3f61de54afe7b82c70148a42252",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of churn_train.csv replaced with an inline DATALINES block (30 sample rows, mixed CHURN=0/1 so the logistic model is non-degenerate). Dropped the source script's two intermediate stepwise/backward PROC LOGISTIC selection calls, which both land on the same 4-variable model the source's own next step already fits directly -- kept the full model, that final reduced model, and the scoring step. Exercises dummy-variable construction, PROC BOXPLOT, PROC LOGISTIC, and OUTPUT-statement scoring of a new observation (stacked ahead of the training data) exactly as in the source."
+}

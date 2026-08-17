@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_bankingfull_vif",
+  "source_file": "Assignment4/HW4Q1.sas",
+  "source_blob_sha": "4ca2ae6a2f600119df9b8a31baa65020caa111ad",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of Bankingfull.txt replaced with an inline DATALINES block (25 sample rows copied verbatim). Bundle stops after the influence/outlier REG model, before the source script's final DATA Balance_3; set Balance_3; block, which self-references a dataset that is never created upstream (a pre-existing error in the student's own script, unrelated to Jenner). Exercises PROC SGSCATTER, PROC CORR, and multiple PROC REG models with /vif and /influence r exactly as written."
+}

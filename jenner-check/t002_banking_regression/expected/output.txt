@@ -1,0 +1,164 @@
+                                 Histogram for Distribution of Average Account Balance
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Balance
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                    35457.900000    Sum Observations       709158.000000
+Std Deviation            5998.419326    Variance              35981034.410526
+Skewness                    0.521234    Kurtosis                    1.299672
+Uncorrected SS        25828893102.000000    Corrected SS          683639653.800000
+Coeff Variation            16.917018    Std Error Mean           1341.287337
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      35457.900000  Std Deviation      5998.419326
+Median    35071.000000  Variance       35981034.410526
+Mode                 .  Range             26435.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      24672.000000
+1%          24672.000000
+5%          25728.500000
+10%         27473.500000
+25% Q1      32268.500000
+50% Median  35071.000000
+75% Q3      38641.500000
+90%         41387.000000
+95%         46424.500000
+99%         51107.000000
+100% Max    51107.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+24672.000000        17  38766.000000         7
+26785.000000        19  40618.000000         2
+28162.000000         5  41032.000000         9
+29950.000000        11  41742.000000        10
+32150.000000        15  51107.000000        12
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.966453431  0.67893469
+Kolmogorov-Smirnov  0.097405479  0.981501491
+Anderson-Darling    0.232742436      0.15
+Cramer-von Mises    0.0269575  0.987123938
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  26.43572    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                              Scatterplot Matrix for Bank Balance and the Other Variables
+
+                              Scatterplot Matrix for Bank Balance and the Other Variables
+
+                    The CORR Procedure
+              4 Variables:    Balance   Age   Education   Income
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Balance          20  35457.90000   5998.41933   709158.00000  24672.00000   51107.00000
+Age              20     37.31000      2.25993      746.20000     33.80000      43.10000
+Education        20     13.98000      1.08414      279.60000     12.70000      16.10000
+Income           20  73305.60000  13661.23490  1466112.00000  53713.00000  107935.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+             Balance       Age  Education    Income
+--------  --------  --------  --------  --------
+Balance    1.00000   0.46088   0.54306   0.80913
+              .       0.0408    0.0133    <.0001
+Age        0.46088   1.00000   0.47096   0.05518
+            0.0408      .       0.0361    0.8173
+Education   0.54306   0.47096   1.00000   0.58793
+            0.0133    0.0361      .       0.0064
+Income     0.80913   0.05518   0.58793   1.00000
+            <.0001    0.8173    0.0064      .
+                                            Regression for All the Variables
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: Balance                                               
+
+Source                 DF   Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ---------------  ---------------  --------  --------
+Model                   3  586219014.07758  195406338.02586     32.09    <.0001
+Error                  16   97420639.72242    6088789.98265                    
+Corrected Total        19  683639653.80000                                     
+
+Root MSE        2467.54736    R-Square            0.8575
+Dependent Mean   35457.90000    Adj R-Sq            0.8308
+Coeff Var          6.95909
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  -27265.26343      9937.55784     -2.74    0.0144
+Age               1    1400.95594       298.74087      4.69    0.0002
+Education         1   -1387.61440       768.66555     -1.81    0.0899
+Income            1       0.40723         0.05389      7.56    <.0001
+
+                Correlation Matrix                
+
+Variable    Balance       Age  Education    Income
+---------  --------  --------  ---------  --------
+Balance     1.00000   0.46088    0.54306   0.80913
+Age         0.46088   1.00000    0.47096   0.05518
+Education   0.54306   0.47096    1.00000   0.58793
+Income      0.80913   0.05518    0.58793   1.00000
+
+                                       Regression for Removing Education Variable
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: Balance                                               
+
+Source                 DF   Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ---------------  ---------------  --------  --------
+Model                   2  566376634.15699  283188317.07849     41.05    <.0001
+Error                  17  117263019.64301    6897824.68488                    
+Corrected Total        19  683639653.80000                                     
+
+Root MSE        2626.37101    R-Square            0.8285
+Dependent Mean   35457.90000    Adj R-Sq            0.8083
+Coeff Var          7.40701
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  -31189.56638     10321.01493     -3.02    0.0077
+Age               1    1108.15291       267.02216      4.15    0.0007
+Income            1       0.34516         0.04417      7.81    <.0001
+
+          Correlation Matrix          
+
+Variable   Balance       Age    Income
+--------  --------  --------  --------
+Balance    1.00000   0.46088   0.80913
+Age        0.46088   1.00000   0.05518
+Income     0.80913   0.05518   1.00000
+

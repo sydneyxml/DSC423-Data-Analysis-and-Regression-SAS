@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T14:40:00Z",
+  "_captured_run_id": "r_63e763817d9e4972aab01bc819a47e8b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Balance (25 rows, 6 columns).",
+    "NOTE: Wrote Balance_1 (25 rows, 5 columns).",
+    "NOTE: Wrote Balance_2 (25 rows, 5 columns).",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

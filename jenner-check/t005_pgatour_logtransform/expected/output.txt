@@ -1,0 +1,356 @@
+                                                Analysis of pgatour2006
+
+
+  Obs              Name  PrizeMoney  DrivingAccuracy    GIR  PuttingAverage  BirdieConversion  PuttsPerRound
+-----  ----------------  ----------  ---------------  -----  --------------  ----------------  -------------
+    1  Aaron_Baddeley         60661            60.73  58.26           1.745             31.36          27.96
+    2  Adam_Scott            262045               62  69.12           1.767             30.39          29.28
+    3  Alex_Aragon             3635            51.12  59.11           1.787             29.89           29.2
+    4  Alex_Cejka             17516             66.4   67.7           1.777             29.33          29.46
+    5  Arjun_Atwal            16683            63.24  64.04           1.761             29.32          28.93
+    6  Arron_Oberholser      107294            62.53  69.27           1.775              29.2          29.56
+    7  Bart_Bryant            50620            72.76  68.67           1.812             24.95          30.06
+    8  Ben_Crane              57273            63.51  62.01           1.736             32.28          28.46
+    9  Ben_Curtis             86782            66.61  65.25           1.798             26.36           29.5
+   10  Bernhard_Langer        23396            62.41  65.66           1.778             28.94          29.17
+   11  Bill_Haas              29567            57.71  64.24           1.786             29.39          29.04
+   12  Billy_Andrade          44080            62.84  66.44           1.788              27.7          29.31
+   13  Billy_Mayfair          47172            70.14  66.55           1.796             26.65          29.36
+   14  Bo_Van_Pelt            49640            60.72  66.45           1.772             31.09          29.24
+   15  Bob_Estes              53610            64.01  66.73           1.777             28.07          29.16
+   16  Bob_May                26129             61.9  69.09           1.785             27.86          29.47
+   17  Bob_Tway               11989            61.16  64.17           1.771             27.68          29.08
+   18  Brad_Faxon             20911            57.56  58.05           1.771             28.13           28.5
+   19  Brandt_Jobe            28658            61.12  67.23            1.79             28.02          29.59
+   20  Brent_Geiberger        19683            67.04  64.95           1.778             28.04          28.96
+
+                                         Histogram - Distribution of PrizeMoney
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  PrizeMoney
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                    50867.200000    Sum Observations      1017344.000000
+Std Deviation           55952.217026    Variance              3130650590.168420
+Skewness                    3.101361    Kurtosis                   11.302536
+Uncorrected SS        111231801930.000000    Corrected SS          59482361213.199982
+Coeff Variation           109.996652    Std Error Mean          12511.296076
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      50867.200000  Std Deviation       55952.217026
+Median    36823.500000  Variance       3130650590.168420
+Mode                 .  Range              258410.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        3635.000000
+1%            3635.000000
+5%            7812.000000
+10%          14336.000000
+25% Q1       20297.000000
+50% Median   36823.500000
+75% Q3       55441.500000
+90%          97038.000000
+95%         184669.500000
+99%         262045.000000
+100% Max    262045.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 3635.000000         3   57273.000000         8
+11989.000000        17   60661.000000         1
+16683.000000         5   86782.000000         9
+17516.000000         4  107294.000000         6
+19683.000000        20  262045.000000         2
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.6460305  0.000009181
+Kolmogorov-Smirnov  0.280524636  0.069518978
+Anderson-Darling    2.197071947    0.0001
+Cramer-von Mises    0.373083846  0.084370958
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.065702    Pr > |t|    0.0007
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                         Histogram - Distribution of PrizeMoney
+
+
+  Obs              Name  PrizeMoney  DrivingAccuracy    GIR  PuttingAverage  BirdieConversion  PuttsPerRound       ln_Prize
+-----  ----------------  ----------  ---------------  -----  --------------  ----------------  -------------  -------------
+    1  Aaron_Baddeley         60661            60.73  58.26           1.745             31.36          27.96  11.0130562664
+    2  Adam_Scott            262045               62  69.12           1.767             30.39          29.28  12.4762715237
+    3  Alex_Aragon             3635            51.12  59.11           1.787             29.89           29.2     8.19836439
+    4  Alex_Cejka             17516             66.4   67.7           1.777             29.33          29.46   9.7708700279
+    5  Arjun_Atwal            16683            63.24  64.04           1.761             29.32          28.93   9.7221455159
+    6  Arron_Oberholser      107294            62.53  69.27           1.775              29.2          29.56  11.5833280091
+    7  Bart_Bryant            50620            72.76  68.67           1.812             24.95          30.06  10.8321020341
+    8  Ben_Crane              57273            63.51  62.01           1.736             32.28          28.46  10.9555845875
+    9  Ben_Curtis             86782            66.61  65.25           1.798             26.36           29.5  11.3711545059
+   10  Bernhard_Langer        23396            62.41  65.66           1.778             28.94          29.17  10.0603203466
+   11  Bill_Haas              29567            57.71  64.24           1.786             29.39          29.04  10.2944141535
+   12  Billy_Andrade          44080            62.84  66.44           1.788              27.7          29.31  10.6937614438
+   13  Billy_Mayfair          47172            70.14  66.55           1.796             26.65          29.36  10.7615557752
+   14  Bo_Van_Pelt            49640            60.72  66.45           1.772             31.09          29.24  10.8125522393
+   15  Bob_Estes              53610            64.01  66.73           1.777             28.07          29.16  10.8894908968
+   16  Bob_May                26129             61.9  69.09           1.785             27.86          29.47  10.1708010876
+   17  Bob_Tway               11989            61.16  64.17           1.771             27.68          29.08   9.3917448417
+   18  Brad_Faxon             20911            57.56  58.05           1.771             28.13           28.5   9.9480306153
+   19  Brandt_Jobe            28658            61.12  67.23            1.79             28.02          29.59  10.2631879153
+   20  Brent_Geiberger        19683            67.04  64.95           1.778             28.04          28.96    9.887510598
+
+                                 Histogram - Distribution of ln_Prize = log(PrizeMoney)
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  ln_Prize
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       10.454812    Sum Observations          209.096247
+Std Deviation               0.902512    Variance                    0.814528
+Skewness                   -0.224415    Kurtosis                    1.597866
+Uncorrected SS           2201.538057    Corrected SS               15.476036
+Coeff Variation             8.632505    Std Error Mean              0.201808
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      10.454812  Std Deviation  0.902512
+Median    10.494088  Variance       0.814528
+Mode              .  Range          4.277907
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       8.198364
+1%           8.198364
+5%           8.795055
+10%          9.556945
+25% Q1       9.917771
+50% Median  10.494088
+75% Q3      10.922538
+90%         11.477241
+95%         12.029800
+99%         12.476272
+100% Max    12.476272
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+8.198364         3  10.955585         8
+9.391745        17  11.013056         1
+9.722146         5  11.371155         9
+9.770870         4  11.583328         6
+9.887511        20  12.476272         2
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.966318245  0.676026789
+Kolmogorov-Smirnov  0.118108242  0.912582528
+Anderson-Darling    0.327757253      0.15
+Cramer-von Mises    0.04691879  0.899828359
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  51.80577    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                            Regression Model - All Variables
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: ln_Prize                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5         6.98894      1.39779      2.31    0.1001
+Error                  14         8.48709      0.60622                    
+Corrected Total        19        15.47604                                 
+
+Root MSE           0.77860    R-Square            0.4516
+Dependent Mean      10.45481    Adj R-Sq            0.2557
+Coeff Var          7.44731
+
+                          Parameter Estimates                           
+
+Variable                DF  Estimate  Standard Error   t Value  Pr > |t|
+----------------  --------  --------  --------------  --------  --------
+Intercept                1   1.92378        47.73121      0.04    0.9684
+DrivingAccuracy          1   0.06469         0.05997      1.08    0.2989
+GIR                      1   0.23723         0.12275      1.93    0.0738
+PuttingAverage           1  18.82783        32.33394      0.58    0.5696
+BirdieConversion         1   0.16673         0.24035      0.69    0.4992
+PuttsPerRound            1  -1.68843         1.30033     -1.30    0.2151
+
+                                          Correlation Matrix                                          
+
+Variable          ln_Prize  DrivingAccuracy       GIR  PuttingAverage  BirdieConversion  PuttsPerRound
+----------------  --------  ---------------  --------  --------------  ----------------  -------------
+ln_Prize           1.00000          0.42478   0.44631        -0.10197           0.05777        0.08892
+DrivingAccuracy    0.42478          1.00000   0.55114         0.30912          -0.53196        0.40111
+GIR                0.44631          0.55114   1.00000         0.45418          -0.36661        0.80078
+PuttingAverage    -0.10197          0.30912   0.45418         1.00000          -0.84080        0.81804
+BirdieConversion   0.05777         -0.53196  -0.36661        -0.84080           1.00000       -0.63263
+PuttsPerRound      0.08892          0.40111   0.80078         0.81804          -0.63263        1.00000
+
+                                       Regression Model - Remove DrivingAccuracy
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: ln_Prize                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         6.28348      1.57087      2.56    0.0813
+Error                  15         9.19255      0.61284                    
+Corrected Total        19        15.47604                                 
+
+Root MSE           0.78284    R-Square            0.4060
+Dependent Mean      10.45481    Adj R-Sq            0.2476
+Coeff Var          7.48783
+
+                          Parameter Estimates                           
+
+Variable                DF  Estimate  Standard Error   t Value  Pr > |t|
+----------------  --------  --------  --------------  --------  --------
+Intercept                1  28.14016        41.30466      0.68    0.5061
+GIR                      1   0.29844         0.10943      2.73    0.0156
+PuttingAverage           1   9.98954        31.44892      0.32    0.7551
+BirdieConversion         1   0.01375         0.19511      0.07    0.9448
+PuttsPerRound            1  -1.89545         1.29309     -1.47    0.1633
+
+                                 Correlation Matrix                                  
+
+Variable          ln_Prize       GIR  PuttingAverage  BirdieConversion  PuttsPerRound
+----------------  --------  --------  --------------  ----------------  -------------
+ln_Prize           1.00000   0.44631        -0.10197           0.05777        0.08892
+GIR                0.44631   1.00000         0.45418          -0.36661        0.80078
+PuttingAverage    -0.10197   0.45418         1.00000          -0.84080        0.81804
+BirdieConversion   0.05777  -0.36661        -0.84080           1.00000       -0.63263
+PuttsPerRound      0.08892   0.80078         0.81804          -0.63263        1.00000
+
+                               Regression Model - Remove DrivingAccuracy & PuttingAverage
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: ln_Prize                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         6.22165      2.07388      3.59    0.0373
+Error                  16         9.25439      0.57840                    
+Corrected Total        19        15.47604                                 
+
+Root MSE           0.76053    R-Square            0.4020
+Dependent Mean      10.45481    Adj R-Sq            0.2899
+Coeff Var          7.27441
+
+                          Parameter Estimates                           
+
+Variable                DF  Estimate  Standard Error   t Value  Pr > |t|
+----------------  --------  --------  --------------  --------  --------
+Intercept                1  39.16568        21.75081      1.80    0.0906
+GIR                      1   0.27914         0.08843      3.16    0.0061
+BirdieConversion         1  -0.03025         0.13350     -0.23    0.8236
+PuttsPerRound            1  -1.57821         0.79794     -1.98    0.0654
+
+                         Correlation Matrix                          
+
+Variable          ln_Prize       GIR  BirdieConversion  PuttsPerRound
+----------------  --------  --------  ----------------  -------------
+ln_Prize           1.00000   0.44631           0.05777        0.08892
+GIR                0.44631   1.00000          -0.36661        0.80078
+BirdieConversion   0.05777  -0.36661           1.00000       -0.63263
+PuttsPerRound      0.08892   0.80078          -0.63263        1.00000
+
+               Output Statistics               
+
+     Obs  Dep Var ln_Prize  Predicted  Residual
+--------  ----------------  ---------  --------
+       1           11.0131    10.3531    0.6599
+       2           12.4763    11.3307    1.1455
+       3            8.1984     8.6779   -0.4795
+       4            9.7709    10.6823   -0.9115
+       5            9.7221    10.4974   -0.7753
+       6           11.5833    10.9667    0.6166
+       7           10.8321    10.1387    0.6934
+       8           10.9556    10.5830    0.3726
+       9           11.3712    10.0251    1.3460
+      10           10.0603    10.5824   -0.5220
+      11           10.2944    10.3775   -0.0831
+      12           10.6938    10.6166    0.0771
+      13           10.7616    10.6002    0.1614
+      14           10.8126    10.6274    0.1852
+      15           10.8895    10.9231   -0.0336
+      16           10.1708    11.0990   -0.9282
+      17            9.3917    10.3466   -0.9548
+      18            9.9480     9.5400    0.4080
+      19           10.2632    10.3856   -0.1224
+      20            9.8875    10.7428   -0.8553
+
+                Output Statistics                 
+
+     Obs  RStudent    DFFITS  Cook's D  Hat Diag H
+--------  --------  --------  --------  ----------
+       1    1.1474    0.9699  0.230609      0.4168
+       2    1.8489    1.0275  0.229283      0.2360
+       3   -1.2143   -1.9590  0.931748      0.7224
+       4   -1.3059   -0.4838  0.056051      0.1207
+       5   -1.0581   -0.2786  0.019265      0.0648
+       6    0.8796    0.3871  0.037998      0.1623
+       7    1.1311    0.8097  0.161102      0.3388
+       8    0.5604    0.3395  0.030099      0.2684
+       9    2.1443    0.9551  0.186173      0.1655
+      10   -0.6939   -0.1646  0.007004      0.0533
+      11   -0.1091   -0.0273  0.000198      0.0588
+      12    0.1021    0.0291  0.000226      0.0752
+      13    0.2224    0.0913  0.002215      0.1442
+      14    0.2700    0.1490  0.005895      0.2336
+      15   -0.0455   -0.0162  0.000070      0.1123
+      16   -1.3467   -0.5362  0.068403      0.1368
+      17   -1.3547   -0.4421  0.046443      0.0963
+      18    0.6571    0.4896  0.062136      0.3570
+      19   -0.1647   -0.0559  0.000832      0.1033
+      20   -1.2271   -0.4817  0.056238      0.1335
+

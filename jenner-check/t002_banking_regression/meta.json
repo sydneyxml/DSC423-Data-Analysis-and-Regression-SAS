@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_banking_regression",
+  "source_file": "Assignment2/HW2.sas",
+  "source_blob_sha": "8c409f04feef09e3308988074ba778191a1c6d12",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of banking.txt replaced with an inline DATALINES block (20 sample rows copied verbatim from the repo's tab-delimited file). Exercises PROC UNIVARIATE with histogram, PROC SGSCATTER, PROC CORR, and two PROC REG models (full vs. Education dropped) exactly as written."
+}

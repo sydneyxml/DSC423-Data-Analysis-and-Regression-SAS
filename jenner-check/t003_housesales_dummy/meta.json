@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_housesales_dummy",
+  "source_file": "Assignment3/HW3Q4.sas",
+  "source_blob_sha": "84ba77b696fe0aba463345eca050cd72eede5cbd",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of HouseSales.txt replaced with an inline DATALINES block (28 sample rows, stratified across all four Region x Type combinations so the H1/R1 boolean dummy variables the script builds are non-degenerate). Exercises PROC SGSCATTER, PROC REG with boolean-expression dummy coding, and REG residual/QQ/Cook's D plots exactly as written."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_pgatour_logtransform",
+  "source_file": "Assignment4/HW4Q2.sas",
+  "source_blob_sha": "f69f7e19272e575a133200a766e70c2b4f4d7e6e",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of pgatour2006.csv replaced with an inline DATALINES block (20 sample rows; player names underscored since the script reads them as a single space-delimited token). Trimmed to 20 rows, dropped PROC SGSCATTER and the duplicate uncorrelated PROC REG passes (kept one PROC REG corr per model) to fit the hosted API's anonymous-tier time budget; each surviving PROC REG call and its /influence r option are unchanged from the source. Bundle stops before the source script's final DATA PGATour2; set PGATour2; block, which self-references a dataset never created upstream (a pre-existing error in the student's own script). Exercises log() transform, PROC UNIVARIATE with histogram, and three nested PROC REG variable-selection models exactly as written."
+}

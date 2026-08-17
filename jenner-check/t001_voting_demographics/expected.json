@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T14:25:00Z",
+  "_captured_run_id": "r_40c4cdb2a757418bb193f714baba24ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote county (25 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 25 observations printed, 7 variables",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
