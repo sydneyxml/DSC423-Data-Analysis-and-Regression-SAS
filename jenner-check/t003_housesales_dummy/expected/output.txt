@@ -1,0 +1,153 @@
+                                                 Analysis - HouseSales
+
+
+  Obs  Region  Type   Price   Cost  H1  R1
+-----  ------  ----  ------  -----  --  --
+    1  M       SF    348744  53000   0   1
+    2  M       SF    274455  41000   0   1
+    3  M       SF    277720  44650   0   1
+    4  M       SF    307373  41292   0   1
+    5  M       SF    271105  45000   0   1
+    6  M       SF    262740  44900   0   1
+    7  M       SF    175000  28000   0   1
+    8  M       T     112740  20700   1   1
+    9  M       T     179365  32200   1   1
+   10  M       T     155870  24650   1   1
+   11  M       T     155270  19600   1   1
+   12  M       T     116415  19600   1   1
+   13  M       T     147905  24650   1   1
+   14  M       T     139955  30400   1   1
+   15  S       SF    301500  59000   0   0
+   16  S       SF    309075  82250   0   0
+   17  S       SF    290190  82250   0   0
+   18  S       SF    322920  82250   0   0
+   19  S       SF    319602  82250   0   0
+   20  S       SF    294990  57000   0   0
+   21  S       SF    286758  57000   0   0
+   22  S       T     335000  68375   1   0
+   23  S       T     294450  73400   1   0
+   24  S       T     267060  73400   1   0
+   25  S       T     250800  73400   1   0
+   26  S       T     269410  73400   1   0
+   27  S       T     267640  73400   1   0
+   28  S       T     260100  73400   1   0
+
+                           Scatterplot Matrix - Selling Price and Other Individual Attributes
+
+                                 Residual Plots - Selling Price, Cost, Home and Region
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Price                                                
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   3  108349352026.23814  36116450675.41271     33.45    <.0001
+Error                  24   25909494185.19043   1079562257.71627                    
+Corrected Total        27  134258846211.42856                                       
+
+Root MSE       32856.69274    R-Square            0.8070
+Dependent Mean  249791.14286    Adj R-Sq            0.7829
+Coeff Var         13.15367
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  103742.01246     54775.12458      1.89    0.0703
+Cost              1       2.95420         0.70247      4.21    0.0003
+H1                1  -52703.80013     13785.34147     -3.82    0.0008
+R1                1   32412.72409     29857.17338      1.09    0.2884
+
+               Correlation Matrix               
+
+Variable     Price      Cost        H1        R1
+--------  --------  --------  --------  --------
+Price      1.00000   0.79079  -0.56228  -0.59046
+Cost       0.79079   1.00000  -0.19652  -0.89166
+H1        -0.56228  -0.19652   1.00000   0.00000
+R1        -0.59046  -0.89166   0.00000   1.00000
+
+                                 Residual Plots - Selling Price, Cost, Home and Region
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Price                                                
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   3  108349352026.23814  36116450675.41271     33.45    <.0001
+Error                  24   25909494185.19043   1079562257.71627                    
+Corrected Total        27  134258846211.42856                                       
+
+Root MSE       32856.69274    R-Square            0.8070
+Dependent Mean  249791.14286    Adj R-Sq            0.7829
+Coeff Var         13.15367
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  103742.01246     54775.12458      1.89    0.0703
+Cost              1       2.95420         0.70247      4.21    0.0003
+H1                1  -52703.80013     13785.34147     -3.82    0.0008
+R1                1   32412.72409     29857.17338      1.09    0.2884
+
+                                 Residual Plots - Selling Price, Cost, Home and Region
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Price                                                
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   2  107077075900.67490  53538537950.33745     49.24    <.0001
+Error                  25   27181770310.75367   1087270812.43015                    
+Corrected Total        27  134258846211.42856                                       
+
+Root MSE       32973.78978    R-Square            0.7975
+Dependent Mean  249791.14286    Adj R-Sq            0.7813
+Coeff Var         13.20054
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  159568.87317     18928.78183      8.43    <.0001
+Cost              1       2.26071         0.29322      7.71    <.0001
+H1                1  -58611.73947     12710.79403     -4.61    0.0001
+
+                                   Scatterplot Matrix - Selling Price, Cost and Home
+
+                                     Residual Plots - Selling Price, Cost and Home
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Price                                                
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   2  107077075900.67490  53538537950.33745     49.24    <.0001
+Error                  25   27181770310.75367   1087270812.43015                    
+Corrected Total        27  134258846211.42856                                       
+
+Root MSE       32973.78978    R-Square            0.7975
+Dependent Mean  249791.14286    Adj R-Sq            0.7813
+Coeff Var         13.20054
+
+                         Parameter Estimates                         
+
+Variable         DF      Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ------------  --------------  --------  --------
+Intercept         1  159568.87317     18928.78183      8.43    <.0001
+Cost              1       2.26071         0.29322      7.71    <.0001
+H1                1  -58611.73947     12710.79403     -4.61    0.0001
+
+          Correlation Matrix          
+
+Variable     Price      Cost        H1
+--------  --------  --------  --------
+Price      1.00000   0.79079  -0.56228
+Cost       0.79079   1.00000  -0.19652
+H1        -0.56228  -0.19652   1.00000
+

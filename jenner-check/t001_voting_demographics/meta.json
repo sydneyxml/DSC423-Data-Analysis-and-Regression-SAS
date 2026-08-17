@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_voting_demographics",
+  "source_file": "Assignment1/HW1.sas",
+  "source_blob_sha": "520cb1e1ee21c66ec6d30d2ec23555592a2c2134",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of voting_1992.txt replaced with an inline DATALINES block (25 sample rows copied verbatim from the repo's tab-delimited file) since the runner uploads script text only, no data files; datafile path was the only other edit. Exercises PROC MEANS, PROC UNIVARIATE with histogram, PROC SORT, PROC BOXPLOT, and PROC FREQ exactly as written."
+}

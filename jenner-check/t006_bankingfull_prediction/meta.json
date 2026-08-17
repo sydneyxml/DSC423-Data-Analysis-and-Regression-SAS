@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_bankingfull_prediction",
+  "source_file": "Assignment5/HW5Q1.sas",
+  "source_blob_sha": "eb90c06c270c99c577c8d1ef0db5af389bbea155",
+  "source_commit": "76b8283d2081065679118712a0f6f0be4ebebac7",
+  "notes": "PROC IMPORT of Bankingfull.txt replaced with an inline DATALINES block (20 sample rows). Dropped the source script's two intermediate DATA steps (Balance_new2, and a Balance_new3; set Balance_new3; self-reference) since neither dataset is actually consumed downstream in the original -- the real logic scores a new observation (missing Balance, given Age/Education/HomeVal/Wealth) by stacking it ahead of the full dataset via DATA Balance_new3; set Balance_pred Balance; and reading off the PROC REG /p clm cli prediction interval for that first row, which this bundle reproduces exactly."
+}

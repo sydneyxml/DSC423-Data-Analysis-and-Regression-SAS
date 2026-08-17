@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T14:30:00Z",
+  "_captured_run_id": "r_440f10273d864dca9987102a3b816181",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote salary (20 rows, 4 columns).",
+    "NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,353 @@
+                                          Analysis & Prediction - churn_train
+
+
+  Obs  GENDER  EDUCATION  LAST_PRICE_PLAN_CHNG_DAY_CNT  TOT_ACTV_SRV_CNT  AGE  PCT_CHNG_IB_SMS_CNT  PCT_CHNG_BILL_AMT  CHURN  COMPLAINT  dGEN  dEDU1  dEDU2  dEDU3  dEDU4  dEDU5  dLPPC  dCOMP
+-----  ------  ---------  ----------------------------  ----------------  ---  -------------------  -----------------  -----  ---------  ----  -----  -----  -----  -----  -----  -----  -----
+    1  M               2                             0                 1   36          0.842105263        0.570971611      0          0     1      1      0      0      0      0      0      0
+    2  F               1                             0                 1   37          0.644067797        0.907455759      0          1     0      0      0      0      0      0      0      1
+    3  M               1                             0                 3   58          1.824561404        1.177105832      0          1     1      0      0      0      0      0      0      1
+    4  F               1                             0                 3   38          0.450704225        1.089216945      0          1     0      0      0      0      0      0      0      1
+    5  M               2                             0                 3   42          1.086021505         0.70790378      0          1     1      1      0      0      0      0      0      1
+    6  M               4                             0                 2   42          1.476923077        1.298181818      0          0     1      0      0      1      0      0      0      0
+    7  M               1                             0                 4   30          0.803418803         1.53530572      0          1     1      0      0      0      0      0      0      1
+    8  M               2                             0                 1   55          0.733333333        0.748134808      0          0     1      1      0      0      0      0      0      0
+    9  M               1                             0                 3   27          1.336538462        2.085205993      0          1     1      0      0      0      0      0      0      1
+   10  F               1                             1                 1   41          0.994535519        1.537974684      0          1     0      0      0      0      0      0      1      1
+   11  M               1                             0                 5   40          1.309734513        0.897297297      0          1     1      0      0      0      0      0      0      1
+   12  M               2                             0                 4   37          0.957345972          1.3434893      0          0     1      1      0      0      0      0      0      0
+   13  M               1                             0                 1   43          1.732484076        0.658443216      0          0     1      0      0      0      0      0      0      0
+   14  F               1                             0                 2   45           2.12244898        1.217777778      0          1     0      0      0      0      0      0      0      1
+   15  M               2                             0                 2   59          1.008695652        1.286579535      0          0     1      1      0      0      0      0      0      0
+   16  F               1                             0                 1   26          0.948837209        1.107332625      0          1     0      0      0      0      0      0      0      1
+   17  M               2                             0                 2   24           1.56302521        0.665483585      0          1     1      1      0      0      0      0      0      1
+   18  F               2                             0                 3   40           0.72489083        0.859948022      0          1     0      1      0      0      0      0      0      1
+   19  M               2                             0                 1   25          0.551724138        0.751006711      1          1     1      1      0      0      0      0      0      1
+   20  F               1                             0                 3   26          0.630136986        0.930717863      1          1     0      0      0      0      0      0      0      1
+   21  M               2                             0                 2   27          0.923076923         1.20361248      1          0     1      1      0      0      0      0      0      0
+   22  M               2                             0                 0   28          2.068965517        1.333868379      1          1     1      1      0      0      0      0      0      1
+   23  M               1                             0                 2   23          1.823529412        1.011904762      1          1     1      0      0      0      0      0      0      1
+   24  M               2                             0                 0   23          1.028571429        1.861139896      1          1     1      1      0      0      0      0      0      1
+   25  M               1                             0                 3   27          0.962962963        0.677346824      1          1     1      0      0      0      0      0      0      1
+   26  M               1                             0                 0   21          0.166666667        1.037817137      1          0     1      0      0      0      0      0      0      0
+   27  M               2                             0                 3   22          0.912280702        0.798794777      1          0     1      1      0      0      0      0      0      0
+   28  M               1                             0                 1   26          2.466666667        1.157175399      1          1     1      0      0      0      0      0      0      1
+   29  F               1                             0                 0   21          0.658227848         0.76344086      1          1     0      0      0      0      0      0      0      1
+   30  F               1                             0                 2   23          0.222222222        0.679681056      1          1     0      0      0      0      0      0      0      1
+
+                                                Boxplot - Age and Churn
+
+                                                Boxplot - Age and Churn
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for AGE
+
+CHURN                 N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    18        24.00        36.00        40.00        43.00        59.00        40.00        10.04
+1                    12        21.00        22.50        24.00        26.50        28.00        24.33         2.46
+------------------------------------------------------------------------------------------------------------
+                                         Boxplot - PCT_CHNG_BILL_AMT and Churn
+
+                                         Boxplot - PCT_CHNG_BILL_AMT and Churn
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for PCT_CHNG_BILL_AMT
+
+CHURN                 N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    18         0.57         0.75         1.10         1.30         2.09         1.09         0.39
+1                    12         0.68         0.76         0.97         1.18         1.86         1.02         0.34
+------------------------------------------------------------------------------------------------------------
+                                            Logistic Regression - Full Model
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.PHONE_NEW  
+Response Variable          CHURN           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is CHURN='1'    
+
+Ordered Value  CHURN     Total Frequency
+-------------  --------  ---------------
+            1  0                      18
+            2  1                      12
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          55.454
+-2 Log L     31.454
+SC           72.268
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    0.6958          1.7186           0.1639      0.6856
+PCT_CHNG_IB_SMS_CNT         1   -0.8595          0.9084           0.8952      0.3441
+PCT_CHNG_BILL_AMT           1   -0.3724          1.2178           0.0935      0.7598
+TOT_ACTV_SRV_CNT            1   -0.6832          0.3667           3.4719      0.0624
+DGEN                        1    1.4885          1.3411           1.2320      0.2670
+DEDU1                       1   -0.4681          1.0213           0.2101      0.6467
+DEDU2                       1    0.0000       1000.0000           0.0000      1.0000
+DEDU3                       1   -1.0647          3.3151           0.1031      0.7481
+DEDU4                       1    0.0000       1000.0000           0.0000      1.0000
+DEDU5                       1    0.0000       1000.0000           0.0000      1.0000
+DLPPC                       1   -1.7678          3.2834           0.2899      0.5903
+DCOMP                       1    1.1831          1.2015           0.9697      0.3247
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+PCT_CHNG_IB_SMS_CNT           0.423         0.071         2.512
+PCT_CHNG_BILL_AMT             0.689         0.063         7.497
+TOT_ACTV_SRV_CNT              0.505         0.246         1.036
+DGEN                          4.431         0.320        61.374
+DEDU1                         0.626         0.085         4.635
+DEDU2                         1.000        <0.001             .
+DEDU3                         0.345        <0.001       228.776
+DEDU4                         1.000        <0.001             .
+DEDU5                         1.000        <0.001             .
+DLPPC                         0.171        <0.001       106.447
+DCOMP                         3.265         0.310        34.396
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      80.6  Somers' D     0.611
+Percent Discordant      19.4  Gamma         0.611
+Percent Tied             0.0  Tau-a         0.303
+Pairs                    216  c             0.806
+
+                                           Logistic regression - Final Model
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.PHONE_NEW  
+Response Variable          CHURN           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is CHURN='1'    
+
+Ordered Value  CHURN     Total Frequency
+-------------  --------  ---------------
+            1  0                      18
+            2  1                      12
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                42.381                    45.135
+SC                 43.782                    52.141
+-2 Log L           40.381                    35.135
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      5.2462         4      0.2630
+Score                 4.8222         4      0.3060
+Wald                  4.1556         4      0.3854
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    1.4500          1.5797           0.8426      0.3587
+PCT_CHNG_IB_SMS_CNT         1   -0.3799          0.7173           0.2805      0.5964
+PCT_CHNG_BILL_AMT           1   -0.6926          1.2196           0.3225      0.5701
+TOT_ACTV_SRV_CNT            1   -0.6904          0.3633           3.6100      0.0574
+DCOMP                       1    0.8036          0.9435           0.7255      0.3943
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+PCT_CHNG_IB_SMS_CNT           0.684         0.168         2.790
+PCT_CHNG_BILL_AMT             0.500         0.046         5.462
+TOT_ACTV_SRV_CNT              0.501         0.246         1.022
+DCOMP                         2.234         0.351        14.195
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      73.6  Somers' D     0.472
+Percent Discordant      26.4  Gamma         0.472
+Percent Tied             0.0  Tau-a         0.234
+Pairs                    216  c             0.736
+
+                                                Prediction - Final Model
+
+
+  Obs  PCT_CHNG_IB_SMS_CNT  PCT_CHNG_BILL_AMT  TOT_ACTV_SRV_CNT  dCOMP  GENDER  EDUCATION  LAST_PRICE_PLAN_CHNG_DAY_CNT  AGE  CHURN  COMPLAINT  dGEN  dEDU1  dEDU2  dEDU3  dEDU4  dEDU5  dLPPC
+-----  -------------------  -----------------  ----------------  -----  ------  ---------  ----------------------------  ---  -----  ---------  ----  -----  -----  -----  -----  -----  -----
+    1                 1.04               1.19                 4      1                  .                             .    .      .          .     .      .      .      .      .      .      .
+    2          0.842105263        0.570971611                 1      0  M               2                             0   36      0          0     1      1      0      0      0      0      0
+    3          0.644067797        0.907455759                 1      1  F               1                             0   37      0          1     0      0      0      0      0      0      0
+    4          1.824561404        1.177105832                 3      1  M               1                             0   58      0          1     1      0      0      0      0      0      0
+    5          0.450704225        1.089216945                 3      1  F               1                             0   38      0          1     0      0      0      0      0      0      0
+    6          1.086021505         0.70790378                 3      1  M               2                             0   42      0          1     1      1      0      0      0      0      0
+    7          1.476923077        1.298181818                 2      0  M               4                             0   42      0          0     1      0      0      1      0      0      0
+    8          0.803418803         1.53530572                 4      1  M               1                             0   30      0          1     1      0      0      0      0      0      0
+    9          0.733333333        0.748134808                 1      0  M               2                             0   55      0          0     1      1      0      0      0      0      0
+   10          1.336538462        2.085205993                 3      1  M               1                             0   27      0          1     1      0      0      0      0      0      0
+   11          0.994535519        1.537974684                 1      1  F               1                             1   41      0          1     0      0      0      0      0      0      1
+   12          1.309734513        0.897297297                 5      1  M               1                             0   40      0          1     1      0      0      0      0      0      0
+   13          0.957345972          1.3434893                 4      0  M               2                             0   37      0          0     1      1      0      0      0      0      0
+   14          1.732484076        0.658443216                 1      0  M               1                             0   43      0          0     1      0      0      0      0      0      0
+   15           2.12244898        1.217777778                 2      1  F               1                             0   45      0          1     0      0      0      0      0      0      0
+   16          1.008695652        1.286579535                 2      0  M               2                             0   59      0          0     1      1      0      0      0      0      0
+   17          0.948837209        1.107332625                 1      1  F               1                             0   26      0          1     0      0      0      0      0      0      0
+   18           1.56302521        0.665483585                 2      1  M               2                             0   24      0          1     1      1      0      0      0      0      0
+   19           0.72489083        0.859948022                 3      1  F               2                             0   40      0          1     0      1      0      0      0      0      0
+   20          0.551724138        0.751006711                 1      1  M               2                             0   25      1          1     1      1      0      0      0      0      0
+   21          0.630136986        0.930717863                 3      1  F               1                             0   26      1          1     0      0      0      0      0      0      0
+   22          0.923076923         1.20361248                 2      0  M               2                             0   27      1          0     1      1      0      0      0      0      0
+   23          2.068965517        1.333868379                 0      1  M               2                             0   28      1          1     1      1      0      0      0      0      0
+   24          1.823529412        1.011904762                 2      1  M               1                             0   23      1          1     1      0      0      0      0      0      0
+   25          1.028571429        1.861139896                 0      1  M               2                             0   23      1          1     1      1      0      0      0      0      0
+   26          0.962962963        0.677346824                 3      1  M               1                             0   27      1          1     1      0      0      0      0      0      0
+   27          0.166666667        1.037817137                 0      0  M               1                             0   21      1          0     1      0      0      0      0      0      0
+   28          0.912280702        0.798794777                 3      0  M               2                             0   22      1          0     1      1      0      0      0      0      0
+   29          2.466666667        1.157175399                 1      1  M               1                             0   26      1          1     1      0      0      0      0      0      0
+   30          0.658227848         0.76344086                 0      1  F               1                             0   21      1          1     0      0      0      0      0      0      0
+   31          0.222222222        0.679681056                 2      1  F               1                             0   23      1          1     0      0      0      0      0      0      0
+
+                                                Prediction - Final Model
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.PHONE_COMB 
+Response Variable          CHURN           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        31
+Number of Observations Used        31
+
+            Response Profile            
+    Probability modeled is CHURN='1'    
+
+Ordered Value  CHURN     Total Frequency
+-------------  --------  ---------------
+            1  0.0                    18
+            2  1.0                    12
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                43.381                    45.444
+SC                 44.815                    52.613
+-2 Log L           41.381                    35.444
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      5.9372         4      0.2039
+Score                 5.4424         4      0.2448
+Wald                  4.6376         4      0.3265
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    1.5400          1.5839           0.9454      0.3309
+PCT_CHNG_IB_SMS_CNT         1   -0.3724          0.7207           0.2671      0.6053
+PCT_CHNG_BILL_AMT           1   -0.7350          1.2331           0.3553      0.5511
+TOT_ACTV_SRV_CNT            1   -0.7300          0.3580           4.1591      0.0414
+dCOMP                       1    0.7927          0.9511           0.6948      0.4045
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+PCT_CHNG_IB_SMS_CNT           0.689         0.168         2.829
+PCT_CHNG_BILL_AMT             0.480         0.043         5.376
+TOT_ACTV_SRV_CNT              0.482         0.239         0.972
+dCOMP                         2.209         0.343        14.250
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      75.4  Somers' D     0.509
+Percent Discordant      24.6  Gamma         0.509
+Percent Tied             0.0  Tau-a         0.249
+Pairs                    228  c             0.754
+
+                                                Prediction - Final Model
+
+
+  Obs  PCT_CHNG_IB_SMS_CNT  PCT_CHNG_BILL_AMT  TOT_ACTV_SRV_CNT  dCOMP  GENDER  EDUCATION  LAST_PRICE_PLAN_CHNG_DAY_CNT  AGE  CHURN  COMPLAINT  dGEN  dEDU1  dEDU2  dEDU3  dEDU4  dEDU5  dLPPC  _LEVEL_      PHAT       LCL       UCL
+-----  -------------------  -----------------  ----------------  -----  ------  ---------  ----------------------------  ---  -----  ---------  ----  -----  -----  -----  -----  -----  -----  -------  --------  --------  --------
+    1                 1.04               1.19                 4      1                  .                             .    .      .          .     .      .      .      .      .      .      .        1  0.135942  0.025595  0.485156
+    2          0.842105263        0.570971611                 1      0  M               2                             0   36      0          0     1      1      0      0      0      0      0        1  0.519154  0.154007  0.864927
+    3          0.644067797        0.907455759                 1      1  F               1                             0   37      0          1     0      0      0      0      0      0      0        1  0.667266  0.329838  0.890962
+    4          1.824561404        1.177105832                 3      1  M               1                             0   58      0          1     1      0      0      0      0      0      0        1  0.197485  0.049062  0.539961
+    5          0.450704225        1.089216945                 3      1  F               1                             0   38      0          1     0      0      0      0      0      0      0        1   0.30453  0.085266  0.672877
+    6          1.086021505         0.70790378                 3      1  M               2                             0   42      0          1     1      1      0      0      0      0      0        1  0.313853  0.098031  0.658128
+    7          1.476923077        1.298181818                 2      0  M               4                             0   42      0          0     1      0      0      1      0      0      0        1  0.193986  0.034666  0.617299
+    8          0.803418803         1.53530572                 4      1  M               1                             0   30      0          1     1      0      0      0      0      0      0        1  0.117627  0.014073   0.55457
+    9          0.733333333        0.748134808                 1      0  M               2                             0   55      0          0     1      1      0      0      0      0      0        1  0.496738   0.16158  0.834853
+   10          1.336538462        2.085205993                 3      1  M               1                             0   27      0          1     1      0      0      0      0      0      0        1  0.131498   0.00939   0.70746
+   11          0.994535519        1.537974684                 1      1  F               1                             1   41      0          1     0      0      0      0      0      0      1        1   0.52545  0.181601  0.846748
+   12          1.309734513        0.897297297                 5      1  M               1                             0   40      0          1     1      0      0      0      0      0      0        1  0.078365  0.007763  0.480269
+   13          0.957345972          1.3434893                 4      0  M               2                             0   37      0          0     1      1      0      0      0      0      0        1  0.061561  0.004743  0.474486
+   14          1.732484076        0.658443216                 1      0  M               1                             0   43      0          0     1      0      0      0      0      0      0        1   0.42086  0.084071  0.851926
+   15           2.12244898        1.217777778                 2      1  F               1                             0   45      0          1     0      0      0      0      0      0      0        1  0.307277  0.079216  0.695781
+   16          1.008695652        1.286579535                 2      0  M               2                             0   59      0          0     1      1      0      0      0      0      0        1  0.224192  0.045535  0.636422
+   17          0.948837209        1.107332625                 1      1  F               1                             0   26      0          1     0      0      0      0      0      0      0        1   0.60717   0.32048  0.835129
+   18           1.56302521        0.665483585                 2      1  M               2                             0   24      0          1     1      1      0      0      0      0      0        1  0.450513   0.14866  0.793795
+   19           0.72489083        0.859948022                 3      1  F               2                             0   40      0          1     0      1      0      0      0      0      0        1  0.318772  0.107536  0.645042
+   20          0.551724138        0.751006711                 1      1  M               2                             0   25      1          1     1      1      0      0      0      0      0        1  0.699565  0.321374  0.919673
+   21          0.630136986        0.930717863                 3      1  F               1                             0   26      1          1     0      0      0      0      0      0      0        1  0.315151  0.103443  0.647312
+   22          0.923076923         1.20361248                 2      0  M               2                             0   27      1          0     1      1      0      0      0      0      0        1  0.240757  0.053833  0.638638
+   23          2.068965517        1.333868379                 0      1  M               2                             0   28      1          1     1      1      0      0      0      0      0        1   0.64148  0.193103  0.930446
+   24          1.823529412        1.011904762                 2      1  M               1                             0   23      1          1     1      0      0      0      0      0      0        1  0.365809  0.129002  0.691968
+   25          1.028571429        1.861139896                 0      1  M               2                             0   23      1          1     1      1      0      0      0      0      0        1  0.641465  0.133943  0.953911
+   26          0.962962963        0.677346824                 3      1  M               1                             0   27      1          1     1      0      0      0      0      0      0        1  0.328743  0.100879  0.681297
+   27          0.166666667        1.037817137                 0      0  M               1                             0   21      1          0     1      0      0      0      0      0      0        1  0.671532  0.184441   0.94867
+   28          0.912280702        0.798794777                 3      0  M               2                             0   22      1          0     1      1      0      0      0      0      0        1  0.171219  0.030883  0.572523
+   29          2.466666667        1.157175399                 1      1  M               1                             0   26      1          1     1      0      0      0      0      0      0        1  0.458472  0.093366  0.874377
+   30          0.658227848         0.76344086                 0      1  F               1                             0   21      1          1     0      0      0      0      0      0      0        1  0.821488   0.39256  0.970387
+   31          0.222222222        0.679681056                 2      1  F               1                             0   23      1          1     0      0      0      0      0      0      0        1  0.572076  0.190353  0.883744
+
